@@ -1,0 +1,410 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>AIblogs.site | AI Tools, Technology, Software & Tutorials</title>
+
+  <meta name="description" content="Explore AI news, artificial intelligence tools, technology, software, Android apps, cybersecurity and practical digital tutorials at AIblogs.site.">
+
+  <meta name="robots" content="index, follow">
+  <meta name="theme-color" content="#0b1020">
+
+  <link rel="canonical" href="https://aiblogs.site/">
+
+  <meta property="og:title" content="AIblogs.site - Explore AI. Discover Tomorrow.">
+  <meta property="og:description" content="Discover AI tools, technology news, software guides and practical tutorials.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aiblogs.site/">
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, sans-serif;
+      background: #0b1020;
+      color: #f4f6ff;
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1200px;
+      margin: auto;
+    }
+
+    header {
+      padding: 18px 5%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+      border-bottom: 1px solid #27304b;
+      background: #0b1020;
+    }
+
+    .logo {
+      font-size: 27px;
+      font-weight: bold;
+      color: #75b5ff;
+    }
+
+    .logo span {
+      color: #54e0c0;
+    }
+
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    nav a {
+      color: #dce5ff;
+      font-size: 14px;
+    }
+
+    nav a:hover {
+      color: #75b5ff;
+    }
+
+    .hero {
+      text-align: center;
+      padding: 85px 20px;
+      background: linear-gradient(135deg, #111b3b, #20245b, #10152b);
+    }
+
+    .hero-label {
+      color: #54e0c0;
+      font-size: 13px;
+      letter-spacing: 3px;
+      margin-bottom: 15px;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 6vw, 58px);
+      line-height: 1.2;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 span {
+      color: #75b5ff;
+    }
+
+    .hero p {
+      color: #c1cce5;
+      max-width: 700px;
+      margin: 0 auto 25px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #397bea;
+      color: white;
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    .btn:hover {
+      background: #2865cf;
+    }
+
+    section {
+      padding: 55px 5%;
+      max-width: 1300px;
+      margin: auto;
+    }
+
+    .section-title {
+      font-size: 28px;
+      margin-bottom: 25px;
+    }
+
+    .section-description {
+      color: #bbc6dc;
+      margin: -12px 0 25px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      background: #151d33;
+      border: 1px solid #283653;
+      border-radius: 13px;
+      padding: 22px;
+      transition: transform 0.2s, border-color 0.2s;
+    }
+
+    .card:hover {
+      transform: translateY(-4px);
+      border-color: #75b5ff;
+    }
+
+    .card h3 {
+      color: #80b8ff;
+      margin-bottom: 9px;
+    }
+
+    .card p {
+      color: #bbc6dc;
+      font-size: 14px;
+    }
+
+    .symbol {
+      font-size: 30px;
+      margin-bottom: 10px;
+    }
+
+    .latest-card {
+      min-height: 150px;
+    }
+
+    .about {
+      background: #121b30;
+      border: 1px solid #283653;
+      border-radius: 14px;
+      padding: 28px;
+    }
+
+    .about p,
+    .contact p {
+      color: #bbc6dc;
+    }
+
+    .contact {
+      background: #121b30;
+      border-radius: 14px;
+      padding: 28px;
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 15px;
+      border-top: 1px solid #283653;
+      color: #aebbd2;
+    }
+
+    footer a {
+      color: #8bbaff;
+      margin: 0 9px;
+      font-size: 14px;
+    }
+
+    footer a:hover {
+      color: #54e0c0;
+    }
+
+    @media (max-width: 650px) {
+      header {
+        justify-content: center;
+      }
+
+      nav {
+        justify-content: center;
+        gap: 12px;
+      }
+
+      nav a {
+        font-size: 12px;
+      }
+
+      .hero {
+        padding: 60px 18px;
+      }
+
+      section {
+        padding: 40px 5%;
+      }
+
+      .section-title {
+        font-size: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <a class="logo" href="#home">AI<span>blogs</span>.site</a>
+
+  <nav aria-label="Main navigation">
+    <a href="#home">Home</a>
+    <a href="#latest">Latest</a>
+    <a href="#categories">Categories</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+  <section class="hero" id="home">
+    <p class="hero-label">AI · TECHNOLOGY · INNOVATION</p>
+
+    <h1>Explore <span>AI.</span><br>Discover Tomorrow.</h1>
+
+    <p>
+      Understand the technology shaping tomorrow.
+      Discover AI news, useful tools, software guides,
+      Android apps and practical technology tutorials.
+    </p>
+
+    <a class="btn" href="#categories">Explore Technology</a>
+  </section>
+
+  <section id="latest">
+    <h2 class="section-title">Latest Topics</h2>
+
+    <p class="section-description">
+      Explore important areas of artificial intelligence and modern technology.
+    </p>
+
+    <div class="grid">
+
+      <article class="card latest-card">
+        <div class="symbol">🤖</div>
+        <h3>Artificial Intelligence</h3>
+        <p>Learn about AI, generative AI and new developments.</p>
+      </article>
+
+      <article class="card latest-card">
+        <div class="symbol">⚡</div>
+        <h3>Useful AI Tools</h3>
+        <p>Discover tools for productivity, learning and creativity.</p>
+      </article>
+
+      <article class="card latest-card">
+        <div class="symbol">💻</div>
+        <h3>Technology Guides</h3>
+        <p>Understand software, applications and digital innovation.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="categories">
+    <h2 class="section-title">Explore Categories</h2>
+
+    <p class="section-description">
+      Find helpful articles, guides and information across different technology topics.
+    </p>
+
+    <div class="grid">
+
+      <article class="card">
+        <div class="symbol">📰</div>
+        <h3>AI News</h3>
+        <p>Artificial intelligence updates, discoveries and industry developments.</p>
+      </article>
+
+      <article class="card">
+        <div class="symbol">⚡</div>
+        <h3>AI Tools</h3>
+        <p>Explore AI tools for productivity, creativity and everyday work.</p>
+      </article>
+
+      <article class="card">
+        <div class="symbol">💻</div>
+        <h3>Technology</h3>
+        <p>Technology trends, innovations and digital insights.</p>
+      </article>
+
+      <article class="card">
+        <div class="symbol">🖥️</div>
+        <h3>Software</h3>
+        <p>Software guides, applications, reviews and helpful tips.</p>
+      </article>
+
+      <article class="card">
+        <div class="symbol">📱</div>
+        <h3>Android Apps</h3>
+        <p>Android applications, features and useful mobile guides.</p>
+      </article>
+
+      <article class="card">
+        <div class="symbol">📚</div>
+        <h3>Tutorials</h3>
+        <p>Practical step-by-step technology learning guides.</p>
+      </article>
+
+      <article class="card">
+        <div class="symbol">🔐</div>
+        <h3>Cybersecurity</h3>
+        <p>Understand online safety, privacy and digital security.</p>
+      </article>
+
+      <article class="card">
+        <div class="symbol">📈</div>
+        <h3>Digital Innovation</h3>
+        <p>Discover emerging technologies and the future of digital services.</p>
+      </article>
+
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="about">
+      <h2 class="section-title">About AIblogs.site</h2>
+
+      <p>
+        AIblogs.site is an independent technology and artificial
+        intelligence blog dedicated to helping readers understand
+        AI tools, software, emerging technologies and the digital world.
+        Our goal is to make technology easier to understand through
+        accessible information, practical guides and useful resources.
+      </p>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="contact">
+      <h2 class="section-title">Stay Connected</h2>
+
+      <p>
+        Explore our technology topics and discover something new.
+        Visit AIblogs.site regularly for helpful information,
+        tutorials and digital innovation.
+      </p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© 2026 AIblogs.site. All rights reserved.</p>
+
+  <p style="margin-top:12px">
+    <a href="about.html">About</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="terms.html">Terms</a>
+    <a href="contact.html">Contact</a>
+    <a href="disclaimer.html">Disclaimer</a>
+    <a href="editorial-policy.html">Editorial Policy</a>
+  </p>
+</footer>
+
+</body>
+  </html>
+  
